@@ -40,7 +40,7 @@ class OptimalStrategy:
     def __call__(self, *args: Any, **kwds: Any) -> Any:
         return self.optimal(*args, **kwds)
 
-    def calculate_hand_value(self, hand: list) -> int:
+    def _calculate_hand_value(self, hand: list) -> int:
         """Calculate the value of a hand in blackjack.
 
         Args:
@@ -100,7 +100,7 @@ class OptimalStrategy:
         Returns:
             bool: True to hit, False to stand.
         """
-        player_value = self.calculate_hand_value(player_hand)
+        player_value = self._calculate_hand_value(player_hand)
         dealer_value = self._get_dealer_value(dealer_upcard)
         soft_hand = self._has_soft_ace(player_hand)
 
