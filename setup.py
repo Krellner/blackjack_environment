@@ -8,7 +8,7 @@ setup(
 	license="MIT",
 	url="https://github.com/Krellner/blackjack_environment",
 	python_requires=">=3.9",
-	py_modules=["blackjack", "blackjack_strategies"],
+	py_modules=["blackjack", "blackjack_strategies","blackjack_optimal"],
 	classifiers=[
 		"Programming Language :: Python :: 3",
 		"License :: OSI Approved :: MIT License",

@@ -116,7 +116,7 @@ class BlackjackGame:
             print(f"Dealer's upcard: {dealer_hand[0]}, ?")
 
         # Player's turn
-        while player_strategy(player_hand, dealer_hand[0]):
+        while self.calculate_hand_value(player_hand) < 21 and player_strategy(player_hand, dealer_hand[0]):
             player_hand.append(self.deal_card())
             if self.logging:
                 print(f"Player hits: {player_hand}")
